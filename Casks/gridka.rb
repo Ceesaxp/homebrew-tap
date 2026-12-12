@@ -1,6 +1,6 @@
 cask "gridka" do
-  version "1.3.1"
-  sha256 "4922ff164d1284a8e47b44c7fdbf981fd908e9fd9bbcb3afa99b5a7e858b8232"
+  version "1.4.0"
+  sha256 "8ea12dee80ec7160277f8f478e6b9b9d266c60b2634ea06cdeff4ae4dfe64ae5"
 
   url "https://github.com/Ceesaxp/gridka/releases/download/v#{version}/Gridka-#{version}.dmg"
   name "Gridka"
@@ -18,6 +18,8 @@ cask "gridka" do
 
   zap trash: [
     "~/Library/Caches/com.gridka.app",
+    "~/Library/Containers/org.ceesaxp.gridka.app",
+    "~/Library/Containers/org.ceesaxp.gridka.app.quicklook",
     "~/Library/Application Support/com.gridka.app",
     "~/Library/Preferences/org.ceesaxp.gridka.app.plist",
     "~/Library/Saved Application State/org.ceesaxp.gridka.app.savedState",
